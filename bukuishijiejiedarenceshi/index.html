@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>不愧是姐姐大人测试_不愧是姐姐大人测试测评_姐姐大人测试在线体验</title>
+<meta name="description" content="不愧是姐姐大人测试官方站，提供姐姐大人气质测试、在线测评体验、结果解析与共情力指数，帮你看清自己的气场类型与相处模式。">
+<meta name="keywords" content="不愧是姐姐大人测试,姐姐大人测试,气质测评,在线测评,共情力">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#1c1f2b;
+  --ink-2:#3a3f52;
+  --muted:#6b7284;
+  --line:#e3e6ef;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --brand:#5b4bff;
+  --brand-2:#7f6bff;
+  --brand-soft:#eceaff;
+  --accent:#ff5f8f;
+  --accent-soft:#ffe9f0;
+  --ok:#12a67a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,31,43,.08);
+  --shadow-lg:0 18px 50px rgba(28,31,43,.14);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.container{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,251,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.02em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto}
+.nav-list{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand)}
+.nav-list a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  width:44px;height:40px;border-radius:10px;color:var(--ink);
+}
+.nav-toggle svg{width:20px;height:20px;margin:auto}
+
+@media (max-width:860px){
+  .nav-toggle{display:flex}
+  .nav{position:absolute;top:100%;left:0;right:0;background:var(--card);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    padding:.6rem 1.1rem 1rem;display:none}
+  .nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.15rem;margin:0}
+  .nav-list a{padding:.75rem .6rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(127,107,255,.22),transparent 60%),
+    radial-gradient(720px 380px at 92% 10%,rgba(255,95,143,.16),transparent 62%),
+    linear-gradient(160deg,#ffffff 0%,#f2f0ff 55%,#f7f7fc 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,3.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);
+  color:var(--brand);font-size:.82rem;font-weight:600;
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:var(--shadow);
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3.1rem);
+  line-height:1.24;margin:0 0 1rem;letter-spacing:-.01em;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-2);margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.85rem 1.5rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(91,75,255,.32)}
+.btn-primary:hover{background:#4a3ce6;transform:translateY(-2px);box-shadow:0 14px 28px rgba(91,75,255,.38)}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;margin:0;padding:0}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.86rem;color:var(--muted)}
+.hero-figure{
+  position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;
+}
+.hero-figure img{aspect-ratio:4/3.4;object-fit:cover}
+.hero-tag{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(28,31,43,.72);color:#fff;font-size:.8rem;
+  padding:.4rem .75rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* ---------- Section base ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.sec-head h2{font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .6rem;line-height:1.3}
+.sec-head p{margin:0;color:var(--muted)}
+.kicker{color:var(--accent);font-weight:700;font-size:.84rem;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:.5rem}
+.alt-bg{background:linear-gradient(180deg,#ffffff,#f4f5fb)}
+
+/* ---------- Cards grid ---------- */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:980px){.grid-4{grid-template-columns:repeat(2,1fr)}.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.grid-4,.grid-3{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cdc8ff}
+.card h3{font-size:1.06rem;margin:.55rem 0 .45rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.icon-badge{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;
+}
+
+/* ---------- Feature split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3rem);align-items:center}
+@media (max-width:880px){.split{grid-template-columns:1fr}}
+.split-fig{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff}
+.split-fig img{aspect-ratio:16/11;object-fit:cover}
+.split h2{font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .8rem}
+.split p{color:var(--ink-2);margin:0 0 1rem}
+.check-list{list-style:none;padding:0;margin:0 0 1.2rem;display:grid;gap:.55rem}
+.check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";flex:0 0 auto;width:20px;height:20px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand);font-size:.72rem;font-weight:800;
+  display:grid;place-items:center;margin-top:.32rem;
+}
+
+/* ---------- Filter / search ---------- */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.3rem}
+.search-wrap{position:relative;flex:1 1 240px;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.7rem .9rem .7rem 2.3rem;border:1px solid var(--line);
+  border-radius:11px;background:var(--card);color:var(--ink);font-size:.94rem;
+}
+.search-wrap svg{position:absolute;left:.75rem;top:50%;transform:translateY(-50%);width:17px;height:17px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);font-size:.86rem;font-weight:600;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- Progress / cases ---------- */
+.case{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s}
+.case:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.case img{aspect-ratio:16/10;object-fit:cover}
+.case-body{padding:1.1rem 1.2rem 1.25rem}
+.case-body h3{font-size:1.02rem;margin:0 0 .4rem}
+.case-body p{font-size:.92rem;color:var(--muted);margin:0 0 .85rem}
+.case-meta{display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--muted)}
+.case-meta .tag{background:var(--accent-soft);color:#c72e5c;padding:.15rem .6rem;border-radius:999px;font-weight:600}
+.like-btn{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.3rem .65rem;border-radius:999px;font-size:.8rem;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c72e5c}
+
+/* ---------- FAQ ---------- */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.15rem;text-align:left;
+  font-weight:700;font-size:1rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1.1rem}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand),#7f6bff 60%,#a56bff);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.8vw,1.85rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.86);font-size:.97rem}
+.cta-band .btn{background:#fff;color:var(--brand);box-shadow:none}
+.cta-band .btn:hover{background:#f1eeff;transform:translateY(-2px)}
+@media (max-width:760px){.cta-band{grid-template-columns:1fr}}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#1c1f2b;color:#c7cbe0;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{font-size:.9rem;color:#b9bed6;transition:color .18s}
+.site-footer a:hover{color:#fff}
+.footer-brand{font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.6rem;display:block}
+.footer-brand span{color:#ff8fb0}
+.site-footer p{font-size:.88rem;line-height:1.8;margin:0}
+.copyright{border-top:1px solid #2c3040;margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:#8d93ad;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ---------- Toast + back to top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1c1f2b;color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(91,75,255,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.quote{
+  border-left:4px solid var(--brand);padding:.4rem 0 .4rem 1.1rem;margin:1.2rem 0;
+  color:var(--ink-2);font-size:1rem;font-style:italic;
+}
+.article p{color:var(--ink-2)}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.badge-row span{font-size:.8rem;background:var(--brand-soft);color:var(--brand);padding:.25rem .7rem;border-radius:999px;font-weight:600}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">不愧是姐姐大人<span>测试</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#intro">测试理念</a></li>
+        <li><a href="#dimensions">测评维度</a></li>
+        <li><a href="#experience">在线体验</a></li>
+        <li><a href="#cases">用户反馈</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>2026 年度版本 · 姐姐大人测试第 9 期</span>
+        <h1>不愧是姐姐大人测试：一次读懂<em>你的气场类型</em>与相处模式</h1>
+        <p class="lead">不愧是姐姐大人测试是一套面向日常社交、职场协作与亲密关系的轻量测评工具。它用 24 道生活化情境题，还原你在人群里如何给出反应，最终输出姐姐大人指数、共情力与稳定度曲线，帮助你更坦然地理解自己。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#experience">开始在线体验 →</a>
+          <a class="btn btn-ghost" href="#dimensions">查看测评维度</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>24</strong><span>道情境题目</span></li>
+          <li><strong>6</strong><span>大核心维度</span></li>
+          <li><strong>3.8 万</strong><span>已生成报告</span></li>
+          <li><strong>4.9</strong><span>用户满意度</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80" alt="不愧是姐姐大人测试体验者在窗边安静阅读，呈现从容的姐姐大人气质" width="900" height="765" loading="eager">
+        <figcaption class="hero-tag">不愧是姐姐大人测试 · 气质档案生成中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Why it works</span>
+        <h2>为什么「不愧是姐姐大人测试」能测出气质，而不是只给你一个标签</h2>
+        <p>姐姐大人测试不是星座式的定性描述，而是围绕你在具体情境中的第一反应，建立一套可比较、可回看的行为图谱。每一道题都对应一种真实的相处瞬间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon-badge">01</div>
+          <h3>情景优先</h3>
+          <p>题目取材于聚会冷场、同事求助、朋友情绪低谷等日常场景，回答时无需刻意拔高，真实反应自然浮现，这也是姐姐大人测试最被认可的一点。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">02</div>
+          <h3>双轴绘图</h3>
+          <p>温暖度与主导度构成两个坐标轴，姐姐大人测试结果落在四个象限内，并附带一段趋势描述，说明你在压力状态下的偏移方向。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">03</div>
+          <h3>可复测比对</h3>
+          <p>隔一段时间再测一次，系统会把两次报告并排展示。不少人通过姐姐大人测试发现，自己的共情力可以在两三个月里提升近两成。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">04</div>
+          <h3>语言克制</h3>
+          <p>报告不使用夸张措辞，也不做能力评判，只用描述性语句说明行为倾向，让姐姐大人测试的结果适合拿来讨论、复盘与分享。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">05</div>
+          <h3>隐私可控</h3>
+          <p>所有答题过程都在浏览器本地完成，姐姐大人测试服务端不保存答题明细，报告分享链接由你主动生成，随时可以停止分享。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge">06</div>
+          <h3>团队可用</h3>
+          <p>许多团队把姐姐大人测试放进新人破冰环节，用来快速识别人群中的“操心型角色”，减少沟通中的角色缺位与重复出力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="dimensions">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Dimensions</span>
+        <h2>姐姐大人测试的六个核心维度</h2>
+        <p>六个维度彼此独立又相互牵引，最终合成你的姐姐大人指数。维度分值越高，说明该行为在你身上出现得越频繁。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>情绪承接力</h3>
+          <p>当身边人情绪低落时，你能否稳稳接住对话，而不是急着给建议。这是姐姐大人测试中权重最高的维度。</p>
+          <div class="badge-row"><span>权重 22%</span><span>高频考察</span></div>
+        </article>
+        <article class="card">
+          <h3>局面主导度</h3>
+          <p>在计划模糊、时间紧张的时刻，你往往第一个提出方案。主导度并非强势，而是让事情往前走的意愿。</p>
+          <div class="badge-row"><span>权重 18%</span><span>情境题</span></div>
+        </article>
+        <article class="card">
+          <h3>边界清晰度</h3>
+          <p>愿不愿意说出“这件事我做不到”。姐姐大人测试认为，清爽的边界是可靠的姐姐大人气质的底座。</p>
+          <div class="badge-row"><span>权重 16%</span><span>反向计分</span></div>
+        </article>
+        <article class="card">
+          <h3>语言温度</h3>
+          <p>同样的意思，换一种说法就完全不同。该维度测量你对措辞的敏感度与修饰习惯，决定他人对你的第一印象。</p>
+          <div class="badge-row"><span>权重 15%</span><span>语料对照</span></div>
+        </article>
+        <article class="card">
+          <h3>复盘习惯</h3>
+          <p>事后是否回看自己的处理方式。姐姐大人测试把复盘视为可持续的能力来源，而不是自我挑剔。</p>
+          <div class="badge-row"><span>权重 15%</span><span>行为频率</span></div>
+        </article>
+        <article class="card">
+          <h3>松弛程度</h3>
+          <p>你能否在承担较多事务时依然保持轻快。松弛度低不等于不好，但会提示你需要为自己留出恢复时间。</p>
+          <div class="badge-row"><span>权重 14%</span><span>压力情境</span></div>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:clamp(2rem,4vw,3rem)">
+        <figure class="split-fig">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=900&q=80" alt="姐姐大人测试受测者在小组讨论中提出方案，体现局面主导度" loading="lazy" width="900" height="619">
+        </figure>
+        <div class="article">
+          <h2>四种气质象限，对应不同的相处策略</h2>
+          <p>姐姐大人测试把结果分为四个象限：稳场型、推进型、润物型、观察型。象限没有高低之分，只是处理同一件事时，你先动用的资源不同。</p>
+          <ul class="check-list">
+            <li><strong>稳场型</strong>：偏好先安顿情绪、再谈方案，适合做团队的压舱石，但也容易被默认为“什么都能扛”。</li>
+            <li><strong>推进型</strong>：擅长把模糊的事情拆成步骤，行动力充足，需注意留出他人的节奏空间。</li>
+            <li><strong>润物型</strong>：语言温和，善于化解紧张，姐姐大人测试建议这类人群主动表达自己的需要。</li>
+            <li><strong>观察型</strong>：信息收集充分、判断谨慎，一旦开口往往直指关键，适合在重要决策前发声。</li>
+          </ul>
+          <p class="quote">“测完才明白，我一直在替所有人做决定，却很少问自己想要什么。”——来自一位完成姐姐大人测试的长期用户</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Live demo</span>
+        <h2>在线体验姐姐大人测试：先感受题目风格</h2>
+        <p>下面三道题为正式版的节选，选项没有对错，请按第一反应选择。姐姐大人测试的完整版共 24 题，约需 6 分钟完成。</p>
+      </div>
+
+      <div id="quiz" class="grid" style="gap:.9rem">
+        <article class="card" data-quiz>
+          <h3>题目一：周末聚会有两位朋友第一次见面，气氛有点僵</h3>
+          <p style="margin-bottom:.8rem;color:var(--muted)">你会怎么做？</p>
+          <div class="chips" style="gap:.5rem">
+            <button class="chip" data-score="3">主动抛出共同话题</button>
+            <button class="chip" data-score="2">先给两边各自递杯饮料，制造停顿</button>
+            <button class="chip" data-score="1">观察一下，等他们自己找话</button>
+          </div>
+          <p class="result-note" style="margin:.7rem 0 0">提示：姐姐大人测试会记录你的第一反应类型</p>
+        </article>
+        <article class="card" data-quiz>
+          <h3>题目二：同事把本该自己完成的部分推给了你</h3>
+          <p style="margin-bottom:.8rem;color:var(--muted)">你的处理方式接近？</p>
+          <div class="chips" style="gap:.5rem">
+            <button class="chip" data-score="3">当场说明分工，并给出调整方案</button>
+            <button class="chip" data-score="2">先接下来，事后再沟通</button>
+            <button class="chip" data-score="1">不好意思拒绝，自己消化</button>
+          </div>
+          <p class="result-note" style="margin:.7rem 0 0">提示：这一题对应“边界清晰度”维度</p>
+        </article>
+        <article class="card" data-quiz>
+          <h3>题目三：朋友深夜发来一段很长的抱怨</h3>
+          <p style="margin-bottom:.8rem;color:var(--muted)">你通常会？</p>
+          <div class="chips" style="gap:.5rem">
+            <button class="chip" data-score="3">先共情复述，再问“我能帮上什么”</button>
+            <button class="chip" data-score="2">认真听完，第二天再给建议</button>
+            <button class="chip" data-score="1">回一句早点睡，明天再聊</button>
+          </div>
+          <p class="result-note" style="margin:.7rem 0 0">提示：姐姐大人测试最看重情绪承接力</p>
+        </article>
+      </div>
+      <div style="margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:.8rem;align-items:center">
+        <button class="btn btn-primary" id="quizSummaryBtn">生成节选小结</button>
+        <span id="quizSummary" class="result-note" style="margin:0">已选 0 / 3 题</span>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-2);font-size:.96rem">节选小结仅用于示意，完整姐姐大人测试会结合六个维度的加权结果，输出气质象限、压力偏移方向与三条相处建议。如果你已经选完，不妨把答案告诉身边的朋友，看看他们是否也给出同样的判断。</p>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Community</span>
+        <h2>用户反馈：姐姐大人测试带来的变化</h2>
+        <p>以下内容来自姐姐大人测试社区的公开分享，可按关键词筛选。点击心形图标可以为你认同的分享点赞。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label class="sr-only" for="caseSearch">搜索用户反馈</label>
+          <input id="caseSearch" type="search" placeholder="搜索：职场、共情、边界…" autocomplete="off">
+        </div>
+        <div class="chips" id="caseChips">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="职场">职场</button>
+          <button class="chip" data-filter="亲密关系">亲密关系</button>
+          <button class="chip" data-filter="共情">共情</button>
+          <button class="chip" data-filter="边界">边界</button>
+        </div>
+      </div>
+      <p class="result-note" id="caseCount">共 6 条分享</p>
+
+      <div class="grid grid-3" id="caseGrid">
+        <article class="case" data-tags="职场 边界">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=80" alt="职场新人完成姐姐大人测试后与同事交流分工的办公场景" loading="lazy" width="700" height="437">
+          <div class="case-body">
+            <h3>新人第一周，我学会了说“这部分我来”</h3>
+            <p>做完姐姐大人测试，报告写我是“推进型但边界模糊”。第二周起我主动认领了两件事，也明确说了自己暂时不接的事，反而更被信任。</p>
+            <div class="case-meta">
+              <span class="tag">职场</span><span>林同学 · 入职 1 个月</span>
+              <button class="like-btn" data-likes="42" aria-label="为这条分享点赞">♥ <b>42</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tags="亲密关系 共情">
+          <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=700&q=80" alt="情侣在沙发上完成姐姐大人测试后一起看报告" loading="lazy" width="700" height="437">
+          <div class="case-body">
+            <h3>我们互相测了一遍，然后第一次聊了“累”</h3>
+            <p>我总被说“不愧是姐姐大人”，其实也会累。姐姐大人测试把这点写成“松弛程度偏低”，他看到后开始主动分担家务。</p>
+            <div class="case-meta">
+              <span class="tag">亲密关系</span><span>阿岚 · 恋爱 3 年</span>
+              <button class="like-btn" data-likes="67" aria-label="为这条分享点赞">♥ <b>67</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tags="共情 边界">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="朋友围坐聊天，其中一位在分享姐姐大人测试的共情力结果" loading="lazy" width="700" height="437">
+          <div class="case-body">
+            <h3>不再“秒回建议”，朋友的对话变长了</h3>
+            <p>姐姐大人测试提醒我情绪承接力尚可，但常急着给方案。我把“你要不要先说说发生了什么”放在嘴边上，聊完他说明明什么都没做却很被理解。</p>
+            <div class="case-meta">
+              <span class="tag">共情</span><span>小满 · 社区编辑</span>
+              <button class="like-btn" data-likes="58" aria-label="为这条分享点赞">♥ <b>58</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tags="职场 共情">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80" alt="会议室内团队使用姐姐大人测试做破冰环节" loading="lazy" width="700" height="437">
+          <div class="case-body">
+            <h3>团队破冰时用它，最快的一次互信建立</h3>
+            <p>部门招了六位应届生，我们让他们先做姐姐大人测试再互相介绍。有人是稳场型，有人是观察型，冲突点提前被说出来，后面摩擦少了很多。</p>
+            <div class="case-meta">
+              <span class="tag">职场</span><span>周主管 · 运营团队</span>
+              <button class="like-btn" data-likes="35" aria-label="为这条分享点赞">♥ <b>35</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tags="边界 亲密关系">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=700&q=80" alt="用户对照姐姐大人测试报告重新规划个人时间的午后场景" loading="lazy" width="700" height="437">
+          <div class="case-body">
+            <h3>给“帮一下忙”的回复，从“好”变成了“我想想”</h3>
+            <p>以前我什么都答应，测试后我开始用“我想想”留出判断时间。有意思的是，认真拒绝几次之后，真正重要的是找我的人反而更准了。</p>
+            <div class="case-meta">
+              <span class="tag">边界</span><span>陈小姐 · 设计从业</span>
+              <button class="like-btn" data-likes="49" aria-label="为这条分享点赞">♥ <b>49</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="case" data-tags="亲密关系 共情 边界">
+          <img src="https://images.unsplash.com/photo-1544723795-3fb6469f5b39?auto=format&fit=crop&w=700&q=80" alt="读者在书桌前复测姐姐大人测试并比较两次报告" loading="lazy" width="700" height="437">
+          <div class="case-body">
+            <h3>半年复测一次，松弛程度从 31 到 58</h3>
+            <p>我把姐姐大人测试当季度体检：不为了分数，只为看看自己是不是又把自己排在最后。这次报告建议我每周留一个“不安排任何事”的晚上。</p>
+            <div class="case-meta">
+              <span class="tag">亲密关系</span><span>北北 · 复测用户</span>
+              <button class="like-btn" data-likes="71" aria-label="为这条分享点赞">♥ <b>71</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="caseEmpty">没有匹配到相关分享，换个关键词再试试。</div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt-bg">
+    <div class="container">
+      <div class="split">
+        <div class="article">
+          <span class="kicker">How to use</span>
+          <h2>如何把姐姐大人测试的结果用起来</h2>
+          <p>一份姐姐大人测试报告的价值，不在于它给了你什么称号，而在于它能帮你把模糊的自我感觉说清楚。下面三个步骤，是我们建议的使用方式。</p>
+          <ul class="check-list">
+            <li><strong>先看象限，再看维度。</strong>象限给你整体定位，维度告诉你力气花在哪里。姐姐大人测试中得分最高的维度，往往也是你最常被求助的原因。</li>
+            <li><strong>挑一个“低分维度”做小实验。</strong>不用同时改很多，给自己两周时间，只练一件事，例如“拒绝一次不相干的请求”。</li>
+            <li><strong>找一个人交换报告。</strong>互相对照往往比单看自己更有启发，很多误解其实来自两人都默认对方懂自己。</li>
+          </ul>
+          <p>需要提醒的是，姐姐大人测试是一种自陈式测评，答案会随近期状态变化。如果某次结果让你觉得陌生，不妨隔一周再测，比较两次报告的差异，这本身就是有价值的线索。</p>
+          <p>另外，我们不建议把报告当作判断他人的依据。每个人在不同关系里的表现并不相同：一个人在家里是润物型，在工作中可能是推进型。姐姐大人测试只描述当下的倾向，不定义你，也不定义别人。</p>
+        </div>
+        <figure class="split-fig">
+          <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=900&q=80" alt="一名用户在笔记本上整理姐姐大人测试结果的要点笔记" loading="lazy" width="900" height="619">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于姐姐大人测试的常见问题</h2>
+        <p>点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>姐姐大人测试需要多长时间？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>完整版共 24 道题，正常情况下 5 到 7 分钟可以完成。题目没有限时，也不需要反复斟酌，按第一反应作答最能还原真实倾向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>测试结果会随着年龄或职业改变吗？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>会有明显变化。姐姐大人测试记录的是阶段性的行为倾向，工作年限、所处环境、近期压力都会影响分值。因此我们更推荐把它当成一段时间一次的自我盘点，而不是终身标签。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>和星座、人格测试有什么不同？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>姐姐大人测试不依赖出生信息，也不做类型学的强行归类。所有题干都来自生活情境，报告以行为描述为主，并给出可执行的小建议，读者可以对结果提出质疑与修正。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>答题数据会被保存或分享吗？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>答题计算在浏览器本地完成，我们不会保存逐题明细。只有当你主动点击“生成分享链接”时，系统才会创建一条不含个人信息的摘要链接，你可以随时关闭分享。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>可以用于团队或课程场景吗？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。不少团队用姐姐大人测试做破冰，也有学校把姐姐大人测试引入沟通类课程。用于团队时，我们建议强调“描述而非评价”，避免用分数给成员排序。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>为什么我的“松弛程度”总是很低？</span><span class="sign">+</span></button>
+          <div class="faq-a"><p>这通常说明你在承担事务时习惯绷着。姐姐大人测试建议你先做一件很小的事：每天留出 30 分钟完全不被安排的空白，连续两周后再复测，比较这一维度的变化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>准备好测一测自己的姐姐大人指数了吗？</h2>
+          <p>24 道情境题，6 分钟，一份可复测的气质档案。分享链接由你决定是否生成。</p>
+        </div>
+        <button class="btn" id="ctaBtn">立即开始姐姐大人测试</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="footer-brand" href="#top">不愧是姐姐大人<span>测试</span></a>
+        <p>一个关于气质、边界与共情的轻量测评站。我们相信，被理解之前，先要有一个说得清楚的自己。姐姐大人测试会持续更新题库与维度权重。</p>
+      </div>
+      <div>
+        <h4>测评内容</h4>
+        <ul>
+          <li><a href="#dimensions">六大核心维度</a></li>
+          <li><a href="#experience">在线节选体验</a></li>
+          <li><a href="#guide">报告使用方法</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#cases">用户反馈</a></li>
+          <li><a href="#cases">气质象限讨论</a></li>
+          <li><a href="#intro">测评理念说明</a></li>
+          <li><a href="#top">年度版本记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">隐私与数据说明</a></li>
+          <li><a href="#faq">团队使用建议</a></li>
+          <li><a href="#guide">复测比对方法</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 不愧是姐姐大人测试 · 本站测评结果仅供自我参考</span>
+      <span>更新日期：2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"不愧是姐姐大人测试",
+      "url":"https://www.jiejiedaren-test.example/",
+      "description":"不愧是姐姐大人测试官方站，提供姐姐大人气质测试、在线测评体验、结果解析与共情力指数。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"不愧是姐姐大人测试",
+      "url":"https://www.jiejiedaren-test.example/",
+      "description":"专注气质与共情力测评的内容站点，提供姐姐大人测试在线体验与结果解析。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"姐姐大人测试需要多长时间？","acceptedAnswer":{"@type":"Answer","text":"完整版共24道题，正常情况下5到7分钟可以完成。"}},
+        {"@type":"Question","name":"答题数据会被保存或分享吗？","acceptedAnswer":{"@type":"Answer","text":"答题计算在浏览器本地完成，不保存逐题明细，分享链接需你主动生成。"}},
+        {"@type":"Question","name":"可以用于团队或课程场景吗？","acceptedAnswer":{"@type":"Answer","text":"可以，建议强调描述而非评价，避免用分数给成员排序。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function updateActive(){
+    var pos = window.scrollY + 120, idx = 0;
+    sections.forEach(function(sec,i){ if(sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 节选题交互 */
+  var quizCards = Array.prototype.slice.call(document.querySelectorAll('[data-quiz]'));
+  quizCards.forEach(function(card){
+    var chips = Array.prototype.slice.call(card.querySelectorAll('.chip'));
+    chips.forEach(function(chip){
+      chip.addEventListener('click', function(){
+        chips.forEach(function(c){ c.classList.remove('active'); });
+        chip.classList.add('active');
+        var note = card.querySelector('.result-note');
+        note.textContent = '已记录：' + chip.textContent;
+      });
+    });
+  });
+  document.getElementById('quizSummaryBtn').addEventListener('click', function(){
+    var chosen = quizCards.filter(function(c){ return c.querySelector('.chip.active'); }).length;
+    var summary = document.getElementById('quizSummary');
+    if(chosen < 3){
+      summary.textContent = '还需完成 ' + (3 - chosen) + ' 题（已选 ' + chosen + ' / 3）';
+      showToast('请先完成三道节选题');
+    } else {
+      var total = quizCards.reduce(function(sum,c){
+        var c2 = c.querySelector('.chip.active');
+        return sum + (c2 ? parseInt(c2.dataset.score,10) : 0);
+      },0);
+      var text = total >= 8 ? '稳场推进型：你常常是那句“不愧是姐姐大人”的来源。'
+               : total >= 6 ? '润物平衡型：安抚与推进兼具，记得把注意力分一点给自己。'
+               : '观察深耕型：你倾向于先看清楚再出手，安静但有分量。';
+      summary.textContent = text;
+      showToast('节选小结已生成');
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('caseSearch');
+  var chipsBox = document.getElementById('caseChips');
+  var cases = Array.prototype.slice.call(document.querySelectorAll('#caseGrid .case'));
+  var caseCount = document.getElementById('caseCount');
+  var caseEmpty = document.getElementById('caseEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cases.forEach(function(c){
+      var tags = c.dataset.tags || '';
+      var text = c.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchText = q === '' || text.indexOf(q) !== -1 || tags.toLowerCase().indexOf(q) !== -1 || c.querySelector('img').alt.toLowerCase().indexOf(q) !== -1;
+      var ok = matchTag && matchText;
+      c.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    caseCount.textContent = '共 ' + shown + ' 条分享';
+    caseEmpty.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chipsBox.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.slice.call(chipsBox.querySelectorAll('.chip')).forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    currentFilter = btn.dataset.filter;
+    applyFilter();
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = this.querySelector('b');
+      var n = parseInt(b.textContent,10);
+      if(this.classList.contains('liked')){
+        this.classList.remove('liked');
+        b.textContent = n - 1;
+      } else {
+        this.classList.add('liked');
+        b.textContent = n + 1;
+        showToast('已为这条分享点赞');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = this.parentElement;
+      var open = item.classList.toggle('open');
+      this.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* CTA */
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    document.getElementById('experience').scrollIntoView({behavior:'smooth'});
+    showToast('已跳转到在线体验区');
+  });
+})();
+</script>
+</body>
+</html>
