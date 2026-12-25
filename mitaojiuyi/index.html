@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>密桃九一mv_密桃九一MV原创影像_密桃九一短片制作</title>
+<meta name="description" content="密桃九一mv是专注原创影像与音乐短片的创作厂牌，提供MV企划、剧情短片、纪录与商业影像全流程制作，用克制而炽热的方式记录每一次心跳。">
+<meta name="keywords" content="密桃九一mv,密桃九一MV原创影像,密桃九一短片制作,音乐短片,剧情短片,影像厂牌">
+<meta name="theme-color" content="#d94f70">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+  :root{
+    --brand:#d94f70;
+    --brand-dark:#a83654;
+    --brand-soft:#fbe6ec;
+    --accent:#3f6f7a;
+    --ink:#221c26;
+    --ink-soft:#5b5462;
+    --line:#eadbe1;
+    --bg:#faf6f8;
+    --card:#fffcfd;
+    --shadow:0 10px 30px rgba(168,54,84,.10);
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  ul{margin:0;padding:0;list-style:none}
+  h1,h2,h3{line-height:1.35;margin:0 0 .6rem}
+  h1{font-size:clamp(1.9rem,5.2vw,3.1rem);letter-spacing:.02em}
+  h2{font-size:clamp(1.35rem,3vw,2rem)}
+  h3{font-size:1.08rem}
+  p{margin:0 0 1rem;color:var(--ink-soft)}
+
+  .wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.25rem}
+
+  /* 顶部导航 */
+  .site-header{
+    position:sticky;top:0;z-index:60;
+    background:rgba(250,246,248,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:64px}
+  .logo{
+    font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.04em;
+    display:flex;align-items:center;gap:.45rem;
+  }
+  .logo-dot{width:10px;height:10px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+  .nav-links{display:flex;gap:1.4rem;align-items:center}
+  .nav-links a{
+    font-size:.95rem;color:var(--ink-soft);padding:.3rem 0;position:relative;
+    transition:color .2s ease;
+  }
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;
+    background:var(--brand);transition:width .25s ease;
+  }
+  .nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-dark)}
+  .nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    padding:.4rem .6rem;font-size:1.3rem;color:var(--brand-dark);cursor:pointer;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand)}
+
+  /* 首屏 */
+  .hero{
+    position:relative;overflow:hidden;
+    background:radial-gradient(70% 90% at 85% 10%, #f7d4de 0%, rgba(247,212,222,0) 60%), linear-gradient(160deg,#fdf3f6 0%, #f6eef2 55%, #eef2f3 100%);
+    padding:clamp(2.5rem,7vw,5rem) 0 clamp(2rem,5vw,3.5rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center}
+  .kicker{
+    display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--brand-dark);
+    background:var(--brand-soft);padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);max-width:34em}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+  .btn{
+    display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease, background .2s ease;
+  }
+  .btn-primary{background:var(--brand);color:#fff9fb;box-shadow:0 8px 20px rgba(217,79,112,.28)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+  .btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:transparent}
+  .btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+  .btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .hero-art{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .hero-art img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+  .hero-art:hover img{transform:scale(1.04)}
+  .stats{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1rem;box-shadow:var(--shadow);
+  }
+  .stat b{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+  .stat span{font-size:.82rem;color:var(--ink-soft)}
+
+  /* 通用 section */
+  section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+  .sec-head{max-width:44rem;margin-bottom:2rem}
+  .sec-head .tag{font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700}
+
+  /* 品牌故事 */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+  .about-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .about-figure img{aspect-ratio:16/11;object-fit:cover}
+  .pillar-list{display:grid;gap:.9rem;margin-top:1.2rem}
+  .pillar{
+    background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand);
+    border-radius:12px;padding:.9rem 1.1rem;transition:box-shadow .2s ease, transform .2s ease;
+  }
+  .pillar:hover{transform:translateX(4px);box-shadow:var(--shadow)}
+  .pillar h3{margin:0 0 .2rem}
+  .pillar p{margin:0;font-size:.92rem}
+
+  /* 作品 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+    transition:all .2s ease;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff9fb;font-weight:600}
+  .chip:focus-visible{outline:2px solid var(--accent)}
+  .search-box{
+    margin-left:auto;display:flex;align-items:center;gap:.5rem;
+    border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.35rem .9rem;
+  }
+  .search-box input{border:none;outline:none;background:transparent;font-size:.9rem;width:11rem;color:var(--ink)}
+  .search-box input::placeholder{color:#a99fa9}
+  .work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+  .work-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+  .work-card figure{margin:0;overflow:hidden;position:relative}
+  .work-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+  .work-card:hover img{transform:scale(1.06)}
+  .work-badge{
+    position:absolute;top:.7rem;left:.7rem;background:rgba(34,28,38,.72);color:#fdf3f6;
+    font-size:.74rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.06em;
+  }
+  .work-body{padding:1.1rem 1.1rem 1rem;display:flex;flex-direction:column;flex:1}
+  .work-body h3{margin-bottom:.3rem}
+  .work-body p{font-size:.9rem;flex:1}
+  .work-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft);margin-bottom:.6rem}
+  .work-actions{display:flex;gap:.5rem;align-items:center;padding-top:.3rem;flex-wrap:wrap}
+  .act-btn{
+    border:1px solid var(--line);background:transparent;border-radius:999px;
+    padding:.32rem .8rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+    display:inline-flex;align-items:center;gap:.35rem;transition:all .2s ease;
+  }
+  .act-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .act-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+  .act-btn.saved{background:#e7f1f2;border-color:var(--accent);color:var(--accent);font-weight:600}
+  .act-btn:focus-visible{outline:2px solid var(--accent)}
+  .empty-note{
+    display:none;padding:1.6rem;text-align:center;color:var(--ink-soft);
+    background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+  }
+
+  /* 流程 */
+  .process{background:linear-gradient(180deg,#f4eef1 0%, #faf6f8 100%)}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+  .step{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;
+    transition:border-color .2s ease, transform .2s ease;
+  }
+  .step:hover{border-color:var(--brand);transform:translateY(-4px)}
+  .step-num{
+    display:inline-flex;width:32px;height:32px;align-items:center;justify-content:center;
+    border-radius:9px;background:var(--brand-soft);color:var(--brand-dark);font-weight:700;margin-bottom:.7rem;
+  }
+  .step p{font-size:.9rem;margin:0}
+
+  /* 团队 */
+  .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem}
+  .member{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    text-align:center;padding-bottom:1rem;transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .member:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .member img{aspect-ratio:1/1;object-fit:cover}
+  .member h3{margin:.9rem 0 .1rem;font-size:1rem}
+  .member p{font-size:.85rem;margin:0 0 .6rem}
+  .link-btn{
+    background:var(--brand-soft);border:none;color:var(--brand-dark);font-size:.82rem;
+    padding:.4rem 1rem;border-radius:999px;cursor:pointer;font-weight:600;transition:background .2s ease;
+  }
+  .link-btn:hover{background:#f5d2dd}
+  .link-btn:focus-visible{outline:2px solid var(--accent)}
+
+  /* 动态 */
+  .news-list{display:grid;gap:1rem}
+  .news-item{
+    display:grid;grid-template-columns:118px 1fr;gap:1.2rem;align-items:center;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;
+    transition:border-color .2s ease;
+  }
+  .news-item:hover{border-color:var(--brand)}
+  .news-date{font-size:.82rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em}
+  .news-item h3{margin:0 0 .2rem;font-size:1rem}
+  .news-item p{margin:0;font-size:.9rem}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.7rem;max-width:56rem}
+  .faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;background:transparent;border:none;text-align:left;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{color:var(--brand-dark)}
+  .faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+  .faq-q span{color:var(--brand);font-size:1.2rem;transition:transform .25s ease}
+  .faq-item.open .faq-q span{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.92rem;color:var(--ink-soft)}
+  .faq-item.open .faq-a{display:block}
+
+  /* 联系 + 页脚 */
+  .contact-band{
+    background:linear-gradient(120deg,#a83654 0%, #d94f70 55%, #3f6f7a 130%);
+    color:#fdf5f7;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  }
+  .contact-band h2{color:#fffafc;margin-bottom:.5rem}
+  .contact-band p{color:#f8e2e8}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .contact-actions .btn-ghost{border-color:#fdf5f7;color:#fdf5f7}
+  .contact-actions .btn-ghost:hover{background:rgba(255,255,255,.16)}
+  .site-footer{padding:2.2rem 0 3rem;border-top:1px solid var(--line);margin-top:2.4rem}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;font-size:.9rem}
+  .footer-grid h3{font-size:.95rem;color:var(--brand-dark)}
+  .footer-grid a:hover{color:var(--brand-dark)}
+  .footer-bottom{
+    display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;
+    margin-top:1.6rem;padding-top:1rem;border-top:1px solid var(--line);
+    font-size:.82rem;color:var(--ink-soft);
+  }
+
+  /* 弹窗 / 提示 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(34,28,38,.55);display:none;
+    align-items:center;justify-content:center;padding:1.2rem;z-index:90;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:var(--card);border-radius:var(--radius);max-width:26rem;width:100%;
+    padding:1.6rem;box-shadow:0 24px 60px rgba(34,28,38,.3);position:relative;
+    animation:pop .22s ease-out;
+  }
+  @keyframes pop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+  .modal h3{margin-bottom:.4rem}
+  .modal p{font-size:.92rem}
+  .modal-close{
+    position:absolute;top:.7rem;right:.8rem;background:none;border:none;
+    font-size:1.4rem;line-height:1;color:var(--ink-soft);cursor:pointer;
+  }
+  .modal-close:hover{color:var(--brand-dark)}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+    background:var(--ink);color:#fdf5f8;padding:.6rem 1.2rem;border-radius:999px;
+    font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s ease, transform .25s ease;
+    z-index:120;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+    background:var(--brand);color:#fff9fb;border:none;cursor:pointer;font-size:1.1rem;
+    box-shadow:0 8px 20px rgba(217,79,112,.34);opacity:0;pointer-events:none;
+    transition:opacity .25s ease, transform .25s ease;z-index:80;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .about-grid{grid-template-columns:1fr}
+    .work-grid{grid-template-columns:repeat(2,1fr)}
+    .steps{grid-template-columns:repeat(2,1fr)}
+    .team-grid{grid-template-columns:repeat(2,1fr)}
+    .contact-band{grid-template-columns:1fr}
+    .footer-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block}
+    .nav-links{
+      display:none;position:absolute;left:0;right:0;top:64px;
+      flex-direction:column;align-items:stretch;gap:0;
+      background:var(--card);border-bottom:1px solid var(--line);
+      padding:.4rem 1.25rem 1rem;box-shadow:var(--shadow);
+    }
+    .nav-links.open{display:flex}
+    .nav-links a{padding:.7rem 0;border-bottom:1px solid var(--line)}
+    .nav-links a:last-child{border-bottom:none}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .work-grid{grid-template-columns:1fr}
+    .steps{grid-template-columns:1fr}
+    .team-grid{grid-template-columns:1fr 1fr}
+    .news-item{grid-template-columns:1fr;gap:.4rem}
+    .search-box{margin-left:0;width:100%}
+    .search-box input{width:100%}
+    .footer-grid{grid-template-columns:1fr}
+    section{padding:2.2rem 0}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="密桃九一mv 首页">
+      <span class="logo-dot" aria-hidden="true"></span>密桃九一mv
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about">品牌故事</a>
+      <a href="#works">代表作品</a>
+      <a href="#process">制作流程</a>
+      <a href="#team">主创团队</a>
+      <a href="#news">影像动态</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">合作联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="kicker">原创影像 · 音乐短片 · 城市纪录</span>
+          <h1 id="heroTitle">密桃九一mv，让每一帧都留下心跳</h1>
+          <p class="lead">密桃九一mv是一支以原创影像为核心的创作厂牌，从音乐短片、剧情短片到品牌商业影像，我们把镜头对准真实情绪，用克制的调度与饱满的色彩，把一段旋律变成一段被记住的画面。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#works">浏览代表作品</a>
+            <a class="btn btn-ghost" href="#contact">提交拍摄需求</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="https://picsum.photos/seed/mitao91hero/900/675" alt="密桃九一mv摄影团队在黄昏天台架设机位拍摄音乐短片" loading="eager">
+        </div>
+      </div>
+
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>380+</b><span>已交付短片作品</span></div>
+        <div class="stat" role="listitem"><b>62</b><span>签约创作者</span></div>
+        <div class="stat" role="listitem"><b>4.8亿</b><span>全网累计播放</span></div>
+        <div class="stat" role="listitem"><b>9项</b><span>影像类奖项提名</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">BRAND STORY</span>
+        <h2 id="aboutTitle">关于密桃九一mv：一间把情绪拍成画面的影像工作室</h2>
+        <p>密桃九一mv成立于二〇一八年，最初只是四个人、一台机器、一间出租屋里的剪辑角。八年时间里，我们把厂牌做成了一条完整的影像链路：企划、脚本、分镜、拍摄、调色、混音，全部由内部团队完成。我们相信好的影像不靠堆砌特效，而靠准确的节奏与诚实的情绪。</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-figure">
+          <img src="https://picsum.photos/seed/mitao91about/960/660" alt="密桃九一mv剪辑室内导演与调色师讨论音乐短片的分镜节奏" loading="lazy">
+        </div>
+        <div>
+          <h3>三条不变的创作准则</h3>
+          <p>从第一条音乐短片到今天的年度拍摄计划，密桃九一mv始终把三件事写在开工单的第一页，提醒每一位进入片场的人。</p>
+          <ul class="pillar-list">
+            <li class="pillar">
+              <h3>情绪优先于画质</h3>
+              <p>观众不会记住你的传感器，只会记住那一秒的心跳。密桃九一mv的剧本会先问情绪，再问机位。</p>
+            </li>
+            <li class="pillar">
+              <h3>克制使用技法</h3>
+              <p>长镜头、手持、固定机位，各有用处。技法服务于叙事，而不是反过来主导叙事方向。</p>
+            </li>
+            <li class="pillar">
+              <h3>让制作可被看见</h3>
+              <p>我们公开幕后花絮与调色对比，让客户与观众看到每一段密桃九一mv作品背后的真实工作过程。</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 代表作品 -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">SELECTED WORKS</span>
+        <h2 id="worksTitle">密桃九一mv代表作品与影像案例</h2>
+        <p>按类型筛选，或用关键词搜索作品名称与题材。每一条作品都可以点赞与收藏，方便你整理属于自己的片单。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip is-active" data-filter="all">全部</button>
+        <button class="chip" data-filter="mv">音乐短片</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="story">剧情短片</button>
+        <button class="chip" data-filter="brand">商业影像</button>
+        <button class="chip" data-filter="anim">动画概念</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="workSearch" placeholder="搜索作品名或题材" aria-label="搜索作品">
+        </label>
+      </div>
+
+      <div class="work-grid" id="workGrid">
+
+        <article class="work-card" data-tags="mv story" data-title="桃色时差 音乐短片 城市 男女主 时差">
+          <figure>
+            <img src="https://picsum.photos/seed/mitao91w1/800/500" alt="密桃九一mv音乐短片《桃色时差》中男女主角在城市天台对视的画面" loading="lazy">
+            <span class="work-badge">音乐短片</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-meta"><span>2026 · 04</span><span>时长 5 分 12 秒</span></div>
+            <h3>《桃色时差》</h3>
+            <p>一首关于错位的慢歌，被拆成三个时区。密桃九一mv用同一对演员在不同光线下的表情，讲完一次没能准时抵达的告别。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" data-count="286" aria-label="点赞这条作品">♥ <span class="like-num">286</span></button>
+              <button class="act-btn save-btn" aria-label="收藏这条作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="doc" data-title="九一·夏至 城市纪录短片 市井 夜市">
+          <figure>
+            <img src="https://picsum.photos/seed/mitao91w2/800/500" alt="密桃九一mv纪录短片《九一·夏至》拍摄的老城夜市摊位灯火通明" loading="lazy">
+            <span class="work-badge">纪录片</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-meta"><span>2026 · 01</span><span>时长 18 分</span></div>
+            <h3>《九一·夏至》</h3>
+            <p>连续九个夜晚蹲守老城夜市，记录收摊前的最后半小时。没有解说词，只有抽风机、铁勺和人与人之间的寒暄。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" data-count="174" aria-label="点赞这条作品">♥ <span class="like-num">174</span></button>
+              <button class="act-btn save-btn" aria-label="收藏这条作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="mv brand" data-title="霓虹回声 商业影像 品牌 街头 霓虹">
+          <figure>
+            <img src="https://picsum.photos/seed/mitao91w3/800/500" alt="密桃九一mv为城市潮牌拍摄的商业影像中霓虹招牌与滑板少年" loading="lazy">
+            <span class="work-badge">商业影像</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-meta"><span>2025 · 11</span><span>时长 90 秒</span></div>
+            <h3>《霓虹回声》</h3>
+            <p>为本土服装品牌定制的季度形象片。密桃九一mv把机位压到膝盖高度，用雨后路面的反光做天然反光板。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" data-count="421" aria-label="点赞这条作品">♥ <span class="like-num">421</span></button>
+              <button class="act-btn save-btn" aria-label="收藏这条作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="anim mv" data-title="云的第九次呼吸 动画概念 手绘 天空">
+          <figure>
+            <img src="https://picsum.photos/seed/mitao91w4/800/500" alt="密桃九一mv动画概念短片《云的第九次呼吸》的手绘天空与漂浮云层" loading="lazy">
+            <span class="work-badge">动画概念</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-meta"><span>2025 · 08</span><span>时长 4 分 05 秒</span></div>
+            <h3>《云的第九次呼吸》</h3>
+            <p>二维手绘与实拍素材叠合的实验短片，把一次深呼吸拆成九个阶段，配合合成器音乐形成循环呼吸感。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" data-count="239" aria-label="点赞这条作品">♥ <span class="like-num">239</span></button>
+              <button class="act-btn save-btn" aria-label="收藏这条作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="story" data-title="午夜放映室 剧情短片 放映 影院 悬疑">
+          <figure>
+            <img src="https://picsum.photos/seed/mitao91w5/800/500" alt="密桃九一mv剧情短片《午夜放映室》中空荡的老影院与一束放映光" loading="lazy">
+            <span class="work-badge">剧情短片</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-meta"><span>2025 · 05</span><span>时长 14 分</span></div>
+            <h3>《午夜放映室》</h3>
+            <p>密桃九一mv的一次叙事冒险：全片只用一个固定机位，让放映机的声音承担全部情绪推动。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" data-count="318" aria-label="点赞这条作品">♥ <span class="like-num">318</span></button>
+              <button class="act-btn save-btn" aria-label="收藏这条作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="doc mv" data-title="一帧之间 幕后纪录 拍摄现场 花絮">
+          <figure>
+            <img src="https://picsum.photos/seed/mitao91w6/800/500" alt="密桃九一mv幕后纪录《一帧之间》拍摄现场灯光师调整柔光箱" loading="lazy">
+            <span class="work-badge">幕后纪录</span>
+          </figure>
+          <div class="work-body">
+            <div class="work-meta"><span>2024 · 12</span><span>时长 11 分</span></div>
+            <h3>《一帧之间》</h3>
+            <p>把镜头对准自己。密桃九一mv用一个拍摄日的时间，记录一条音乐短片从布光到收工的完整呼吸。</p>
+            <div class="work-actions">
+              <button class="act-btn like-btn" data-count="152" aria-label="点赞这条作品">♥ <span class="like-num">152</span></button>
+              <button class="act-btn save-btn" aria-label="收藏这条作品">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的作品，试着换一个关键词，或点击“全部”查看完整片单。</p>
+    </div>
+  </section>
+
+  <!-- 制作流程 -->
+  <section id="process" class="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">WORKFLOW</span>
+        <h2 id="processTitle">密桃九一mv的四段式制作流程</h2>
+        <p>清晰的流程让创意落地更稳。每一个项目都会经过以下四个阶段，客户在每个节点都会收到可确认的交付物。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="step-num">1</span>
+          <h3>采风与命题</h3>
+          <p>先听音乐、读脚本、走一遍场地。密桃九一mv在这一步确认作品的情绪关键词与视觉基调。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">2</span>
+          <h3>脚本与分镜</h3>
+          <p>输出文字脚本、分镜草图与参考片单，明确镜头数量、调度方式与拍摄天数。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">3</span>
+          <h3>拍摄与调度</h3>
+          <p>现场由导演、摄影、灯光与美术四线并行，每一个镜头都保留可回看的素材标注。</p>
+        </div>
+        <div class="step">
+          <span class="step-num">4</span>
+          <h3>后期与混音</h3>
+          <p>剪辑、调色、音效、混音同步推进，交付成片与三个平台的适配版本。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主创团队 -->
+  <section id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">CREW</span>
+        <h2 id="teamTitle">密桃九一mv主创团队</h2>
+        <p>点击成员卡片可以查看他们的创作主张与代表作品，了解密桃九一mv在片场里的分工方式。</p>
+      </div>
+      <div class="team-grid">
+        <div class="member">
+          <img src="https://picsum.photos/seed/mitao91t1/500/500" alt="密桃九一mv导演林未的访谈肖像照" loading="lazy">
+          <h3>林未</h3>
+          <p>导演 · 联合创始人</p>
+          <button class="link-btn" data-member="林未|导演 · 联合创始人|主推进剧情类与音乐短片叙事，主张“先写情绪再写分镜”。代表作品《桃色时差》《午夜放映室》。">查看详情</button>
+        </div>
+        <div class="member">
+          <img src="https://picsum.photos/seed/mitao91t2/500/500" alt="密桃九一mv摄影指导周叙在片场的半身肖像" loading="lazy">
+          <h3>周叙</h3>
+          <p>摄影指导</p>
+          <button class="link-btn" data-member="周叙|摄影指导|偏好自然光与手持运镜，擅长在低照度环境下保留皮肤质感。参与密桃九一mv商业影像《霓虹回声》全程拍摄。">查看详情</button>
+        </div>
+        <div class="member">
+          <img src="https://picsum.photos/seed/mitao91t3/500/500" alt="密桃九一mv剪辑与调色师沈禾的工作肖像" loading="lazy">
+          <h3>沈禾</h3>
+          <p>剪辑与调色</p>
+          <button class="link-btn" data-member="沈禾|剪辑与调色|负责成片节奏与色彩统一，为密桃九一mv建立了暖粉与冷青两套调色模板，可在项目中快速切换。">查看详情</button>
+        </div>
+        <div class="member">
+          <img src="https://picsum.photos/seed/mitao91t4/500/500" alt="密桃九一mv声音设计陆迟录制环境音的肖像" loading="lazy">
+          <h3>陆迟</h3>
+          <p>声音设计</p>
+          <button class="link-btn" data-member="陆迟|声音设计|专注环境声采集与音乐混音，主张声音是影像的第二条叙事线，代表作《九一·夏至》《一帧之间》。">查看详情</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">NEWS</span>
+        <h2 id="newsTitle">密桃九一mv影像动态</h2>
+        <p>最新的项目进展、开放征集与放映活动都会在这里更新，欢迎持续关注。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="news-date">2026 / 12 / 18</div>
+          <div>
+            <h3>年度音乐短片合集《时差三章》进入最终混音</h3>
+            <p>密桃九一mv本年度三支音乐短片已完成调色，正由声音团队进行终混，预计次年一月上线。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026 / 11 / 05</div>
+          <div>
+            <h3>「一帧之间」开放征集：八个拍摄日，八位新导演</h3>
+            <p>面向高校与独立创作者开放幕后纪录拍摄名额，入选者将进入密桃九一mv片场全程跟组。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-date">2026 / 09 / 22</div>
+          <div>
+            <h3>《九一·夏至》入选城市影像展映单元</h3>
+            <p>纪录短片《九一·夏至》将在年度城市影像展映中放映两场，映后设主创交流环节。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于密桃九一mv的常见问答</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一条音乐短片的制作周期大概多久？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a">常规项目为四到六周：采风与脚本一周、分镜与筹备一周、拍摄一至两天、后期与混音两至三周。若涉及动画合成，建议预留额外两周。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">密桃九一mv是否接受个人创作者投稿？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a">接受。我们每季度开放一次投稿窗口，提交故事梗概、参考片单与过往作品即可。通过初审的项目会安排一次线上沟通。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">拍摄可以使用客户自带的场地与设备吗？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。客户自带场地时我们只做勘景与布光评估；自带设备需在开机前完成兼容性核对，确保素材规格统一。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">成片交付包含哪些格式与版本？<span aria-hidden="true">＋</span></button>
+          <div class="faq-a">默认交付横版高清成片、竖版切条版本与无字幕版三类文件，并附一份素材清单与调色参数说明。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="contact-band">
+        <div>
+          <h2 id="contactTitle">把下一个镜头交给密桃九一mv</h2>
+          <p>无论是一首歌、一段城市记忆，还是一支品牌形象片，都可以先聊聊想法。留下需求后，我们会在两个工作日内回信。</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="#works">再看一遍作品</a>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>密桃九一mv</h3>
+        <p>原创影像与音乐短片创作厂牌，用克制的镜头语言记录真实情绪。业务覆盖音乐短片、剧情短片、城市纪录与品牌商业影像。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#process">制作流程</a></li>
+          <li><a href="#team">主创团队</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>密桃九一mv</li>
+          <li>密桃九一MV原创影像</li>
+          <li>密桃九一短片制作</li>
+          <li>音乐短片拍摄 · 剧情短片</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 密桃九一mv 影像工作室 · 保留所有权利</span>
+      <span>镜头之内，心跳之间</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">主创信息</h3>
+    <p id="modalRole"></p>
+    <p id="modalDesc"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"密桃九一mv",
+  "alternateName":"密桃九一MV原创影像",
+  "description":"密桃九一mv是专注原创影像与音乐短片的创作厂牌，提供MV企划、剧情短片、城市纪录与商业影像全流程制作。",
+  "url":"https://www.example.com/",
+  "foundingDate":"2018",
+  "knowsAbout":["密桃九一mv","密桃九一MV原创影像","密桃九一短片制作","音乐短片制作","剧情短片制作"],
+  "contactPoint":{"@type":"ContactPoint","contactType":"商务合作","availableLanguage":"zh-CN"},
+  "makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":"原创影像与音乐短片全流程制作"}}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"密桃九一mv",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/#works?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 作品筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.work-card');
+  var search = document.getElementById('workSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var tagOk = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var qOk = !q || title.indexOf(q) > -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? 'flex' : 'none';
+      if(visible) shown++;
+    });
+    emptyNote.style.display = shown ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已为这条作品点赞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入你的片单收藏' : '已从片单移除');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalRole = document.getElementById('modalRole');
+  var modalDesc = document.getElementById('modalDesc');
+
+  document.querySelectorAll('.link-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var parts = (btn.getAttribute('data-member') || '').split('|');
+      modalTitle.textContent = parts[0] || '主创信息';
+      modalRole.textContent = parts[1] || '';
+      modalDesc.textContent = parts[2] || '';
+      mask.classList.add('show');
+    });
+  });
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 复制链接 + Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享密桃九一mv');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
